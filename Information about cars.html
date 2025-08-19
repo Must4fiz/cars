@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cars Information Hub</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background: #111;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #222;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      padding: 15px 20px;
+      text-decoration: none;
+      display: block;
+    }
+    nav a:hover {
+      background: #ff9800;
+      color: black;
+    }
+    section {
+      padding: 40px;
+    }
+    h2 {
+      color: #ff9800;
+      margin-top: 0;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+    .flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .flex .card {
+      flex: 1 1 280px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+    th, td {
+      padding: 12px;
+      text-align: center;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    .dark-mode {
+      background: #121212;
+      color: #eee;
+    }
+    .dark-mode header, .dark-mode footer, .dark-mode nav {
+      background: #000;
+    }
+    .top-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #ff9800;
+      border: none;
+      padding: 12px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: none;
+    }
+    .author {
+      background: #ff9800;
+      color: #111;
+      padding: 20px;
+      border-radius: 10px;
+      margin-top: 30px;
+      text-align: center;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🚗 Cars Information Hub</h1>
+    <p>All About Cars: Past, Present & Future</p>
+    <button onclick="toggleDarkMode()">🌙 Toggle Dark Mode</button>
+  </header>
+
+  <nav>
+    <a href="#intro">Home</a>
+    <a href="#types">Types</a>
+    <a href="#brands">Brands</a>
+    <a href="#history">History</a>
+    <a href="#future">Future Cars</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+    <a href="#about">About Author</a>
+  </nav>
+
+  <section id="intro">
+    <h2>Introduction</h2>
+    <p>
+      Cars are more than just machines; they are symbols of progress, freedom, and innovation. 
+      Over the decades, cars have evolved from simple motorized carriages to high-tech, AI-powered electric vehicles.
+    </p>
+  </section>
+
+  <section id="types">
+    <h2>Types of Cars</h2>
+    <div class="flex">
+      <div class="card"><h3>Sedan</h3><p>Comfortable, efficient, and stylish. Examples: Toyota Corolla, Honda Accord.</p></div>
+      <div class="card"><h3>SUV</h3><p>Spacious, powerful, great for families. Examples: BMW X5, Toyota Prado.</p></div>
+      <div class="card"><h3>Sports Car</h3><p>Speed and performance at their best. Examples: Ferrari, Lamborghini.</p></div>
+      <div class="card"><h3>Electric</h3><p>Eco-friendly with cutting-edge technology. Examples: Tesla Model S, Nissan Leaf.</p></div>
+    </div>
+  </section>
+
+  <section id="brands">
+    <h2>Famous Car Brands</h2>
+    <table>
+      <tr>
+        <th>Brand</th>
+        <th>Country</th>
+        <th>Specialty</th>
+      </tr>
+      <tr><td>Toyota</td><td>Japan</td><td>Reliability & Efficiency</td></tr>
+      <tr><td>BMW</td><td>Germany</td><td>Luxury & Performance</td></tr>
+      <tr><td>Ferrari</td><td>Italy</td><td>Exotic Sports Cars</td></tr>
+      <tr><td>Tesla</td><td>USA</td><td>Electric Innovation</td></tr>
+    </table>
+  </section>
+
+  <section id="history">
+    <h2>History of Cars</h2>
+    <div class="card">
+      <p>The first modern car was invented by Karl Benz in 1886. Since then, cars have gone through:</p>
+      <ul>
+        <li><b>1900s:</b> Early gasoline cars</li>
+        <li><b>1950s:</b> Muscle cars & post-war boom</li>
+        <li><b>2000s:</b> Hybrid cars (Toyota Prius)</li>
+        <li><b>2020s:</b> Electric cars & self-driving technology</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="future">
+    <h2>The Future of Cars</h2>
+    <div class="card">
+      <p>The future of cars is exciting with:</p>
+      <ol>
+        <li>Autonomous (self-driving) cars</li>
+        <li>Fully electric and hydrogen fuel cell vehicles</li>
+        <li>Flying cars and air taxis</li>
+        <li>AI-powered traffic systems</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Car Gallery</h2>
+    <div class="flex gallery">
+      <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Ferrari_488_Spider_IMG_0719.jpg"></div>
+      <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Tesla_Model_S_02_2013.jpg"></div>
+      <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/4/40/2018_Toyota_Camry_SE_front_5.5.18.jpg"></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <label>Name:</label><br>
+      <input type="text" required><br><br>
+      <label>Email:</label><br>
+      <input type="email" required><br><br>
+      <label>Message:</label><br>
+      <textarea rows="5" required></textarea><br><br>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <section id="about">
+    <h2>About the Author</h2>
+    <div class="author">
+      <p>👤 Website made by: <b>Must4fiz</b></p>
+      <p>📅 Age: 15</p>
+      <p>🎓 Student</p>
+      <p>🏫 Studying in <b>Future ICT School</b></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Cars Information Hub | Created by Must4fiz</p>
+  </footer>
+
+  <button class="top-btn" onclick="scrollTopFunc()">⬆</button>
+
+  <script>
+    // Dark Mode
+    function toggleDarkMode() {
+      document.body.classList.toggle("dark-mode");
+    }
+
+    // Back to Top Button
+    let topBtn = document.querySelector(".top-btn");
+    window.onscroll = function() {
+      if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        topBtn.style.display = "block";
+      } else {
+        topBtn.style.display = "none";
+      }
+    };
+    function scrollTopFunc() {
+      document.body.scrollTop = 0;
+      document.documentElement.scrollTop = 0;
+    }
+  </script>
+
+</body>
+</html>
